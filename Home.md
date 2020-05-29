@@ -1,5 +1,8 @@
 # Welcome to the dmgr wiki!
 
+## Installation
+You just have to run the python script 'install.py' in the zip you downloaded.
+
 ## Usage
 The --help command explains dmgr very accurate. Here it is:
 
